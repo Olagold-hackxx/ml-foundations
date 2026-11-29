@@ -21,7 +21,7 @@ def batch_gradient_descent(X, y, alpha=0.01, iterations=1000, theta0=None):
     if theta0 is None:
         theta0 = np.zeros(X.shape[1])
     theta = theta0.copy()
-    costs = np.zeros(iterations)
+    costs = np.zeros(iterations+1)
     
     for i in range(iterations):
         # Compute the gradient
@@ -34,3 +34,4 @@ def batch_gradient_descent(X, y, alpha=0.01, iterations=1000, theta0=None):
     
     return theta, costs
    # cost should decrease monotonically for a stable alpha
+   
