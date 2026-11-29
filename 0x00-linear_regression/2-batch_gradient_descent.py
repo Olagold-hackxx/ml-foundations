@@ -34,4 +34,3 @@ def batch_gradient_descent(X, y, alpha=0.01, iterations=1000, theta0=None):
     
     return theta, costs
    # cost should decrease monotonically for a stable alpha
-   
